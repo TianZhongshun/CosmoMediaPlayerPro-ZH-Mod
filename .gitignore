@@ -1,0 +1,36 @@
+# Build output
+src/bin/
+src/obj/
+bin/
+obj/
+
+# Lyric sync runtime data (generated at run time; may contain what you are listening to)
+qrc-tools/qq-title.txt
+qrc-tools/.sync.pid
+qrc-tools/.watch-title.pid
+qrc-tools/*.log
+qrc-tools/*.err
+web/js/live-version.js
+web/js/local-lyrics-auto.js
+# live-lyrics.js IS tracked: a fresh copy needs the empty placeholder. The sync
+# service overwrites it at run time, so local edits to it show up as changes.
+
+# Local lyric library (personal files)
+_lrc/
+
+# Backups
+_original_backup/
+_backup*/
+*.before-*
+*.bak
+CosmoPlayer.exe.before-*
+
+# Test harness
+_test/
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
